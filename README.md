@@ -14,9 +14,3 @@ A comprehensive financial management dashboard built with the MERN stack. This a
 * **Backend:** Node.js, Express.js
 * **Database:** MongoDB, Mongoose
 * **Security:** JSON Web Tokens (JWT), Bcrypt.js
-
-## ⚙️ Installation & Setup
-1. Clone the repository: `git clone https://github.com/Aryan1182/mern-expense-tracker.git`
-2. Install dependencies for both frontend and backend using `npm install`.
-3. Create a `.env` file in the backend directory with your `MONGODB_URI` and `JWT_SECRET`.
-4. Start the development servers.
