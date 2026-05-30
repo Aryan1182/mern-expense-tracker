@@ -22,7 +22,7 @@ const Profile = ({ user: initialUser }) => {
     const fetchUserData = async () => {
       try {
         const token = localStorage.getItem('token');
-        const response = await axios.get('http://localhost:4000/api/user/me', {
+        const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/user/me', {
           headers: { Authorization: `Bearer ${token}` }
         });
         if (response.data.success) {
@@ -44,7 +44,7 @@ const Profile = ({ user: initialUser }) => {
     try {
       const token = localStorage.getItem('token');
       const response = await axios.put(
-        'http://localhost:4000/api/user/profile',
+        'https://expense-tracker-api-y9ly.onrender.com/api/user/profile',
         { name, email },
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -81,7 +81,7 @@ const Profile = ({ user: initialUser }) => {
     try {
       const token = localStorage.getItem('token');
       const response = await axios.put(
-        'http://localhost:4000/api/user/password',
+        'https://expense-tracker-api-y9ly.onrender.com/api/user/password',
         { currentPassword, newPassword },
         { headers: { Authorization: `Bearer ${token}` } }
       );

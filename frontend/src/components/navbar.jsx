@@ -19,7 +19,7 @@ import {
 import axios from "axios";
 
 const BASE_URL =
-  "http://localhost:4000/api";
+  "https://expense-tracker-api-y9ly.onrender.com/api";
 
 const Navbar = ({
   user: propUser,

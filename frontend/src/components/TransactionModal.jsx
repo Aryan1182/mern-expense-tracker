@@ -31,8 +31,8 @@ const TransactionModal = ({ isOpen, onClose, onSuccess }) => {
     try {
       const token = localStorage.getItem('token');
       const endpoint = type === 'income' 
-        ? 'http://localhost:4000/api/income/add' 
-        : 'http://localhost:4000/api/expense/add';
+        ? 'https://expense-tracker-api-y9ly.onrender.com/api/income/add' 
+        : 'https://expense-tracker-api-y9ly.onrender.com/api/expense/add';
 
       const response = await axios.post(
         endpoint,

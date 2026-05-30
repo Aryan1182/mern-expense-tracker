@@ -20,7 +20,7 @@ const Income = () => {
   const fetchIncomes = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.get('http://localhost:4000/api/income/get', {
+      const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/income/get', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setIncomes(response.data);
@@ -40,7 +40,7 @@ const Income = () => {
     
     try {
       const token = localStorage.getItem('token');
-      await axios.delete(`http://localhost:4000/api/income/delete/${id}`, {
+      await axios.delete(`https://expense-tracker-api-y9ly.onrender.com/api/income/delete/${id}`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       // Refresh the list after deletion
@@ -54,7 +54,7 @@ const Income = () => {
     try {
       const token = localStorage.getItem('token');
       // Using blob response type to handle file download in Axios
-      const response = await axios.get('http://localhost:4000/api/income/downloadexcel', {
+      const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/income/downloadexcel', {
         headers: { Authorization: `Bearer ${token}` },
         responseType: 'blob', 
       });

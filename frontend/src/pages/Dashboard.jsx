@@ -22,7 +22,7 @@ const Dashboard = () => {
     const fetchDashboardData = async () => {
       try {
         const token = localStorage.getItem('token');
-        const response = await axios.get('http://localhost:4000/api/dashboard', {
+        const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/dashboard', {
           headers: {
             Authorization: `Bearer ${token}`
           }

@@ -20,7 +20,7 @@ const Expense = () => {
   const fetchExpenses = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.get('http://localhost:4000/api/expense/get', {
+      const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/expense/get', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setExpenses(response.data);
@@ -40,7 +40,7 @@ const Expense = () => {
     
     try {
       const token = localStorage.getItem('token');
-      await axios.delete(`http://localhost:4000/api/expense/delete/${id}`, {
+      await axios.delete(`https://expense-tracker-api-y9ly.onrender.com/api/expense/delete/${id}`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       // Refresh the list after deletion
@@ -53,7 +53,7 @@ const Expense = () => {
   const handleExport = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.get('http://localhost:4000/api/expense/downloadexcel', {
+      const response = await axios.get('https://expense-tracker-api-y9ly.onrender.com/api/expense/downloadexcel', {
         headers: { Authorization: `Bearer ${token}` },
         responseType: 'blob', 
       });
